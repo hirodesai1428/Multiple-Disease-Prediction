@@ -81,7 +81,7 @@ A Streamlit web application for predicting **Diabetes**, **Heart Disease**, and 
 
 This project is for educational and demonstration purposes only and is not a substitute for professional medical advice, diagnosis, or treatment.
 
-## 👨‍💻 Author
+## Author
 
 **Hiro Desai**  
 M.Sc.IT | Python | Machine Learning | Computer Vision
